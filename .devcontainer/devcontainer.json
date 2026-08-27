@@ -1,0 +1,5 @@
+{
+  "name": "Ubuntu GUI Terminal",
+  "forwardPorts": [6080],
+  "postStartCommand": "bash /workspaces/terminal/desktop.sh"
+}
